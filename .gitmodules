@@ -1,0 +1,6 @@
+[submodule "easy-workflow-harness"]
+	path = easy-workflow-harness
+	url = https://github.com/willju-wangqian/easy-workflow-harness.git
+[submodule "garden-skills"]
+	path = garden-skills
+	url = https://github.com/ConardLi/garden-skills.git
